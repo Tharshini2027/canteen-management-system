@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <div class="cart-container">
+        <h1>Your Cart</h1>
+        <table id="cart-table">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th>Remove</th>
+                </tr>
+            </thead>
+            <tbody id="cart-items">
+                <!-- Cart items will be dynamically added here -->
+            </tbody>
+        </table>
+        
+        <div class="total-container">
+            <h3>Total: Rs.<span id="cart-total">0</span></h3>
+        </div>
+
+        <!-- Address form for placing an order -->
+        <div class="address-container">
+            <h3>Enter Delivery Address:</h3>
+            
+            <form id="address-form" action="ord placed.html">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required><br>
+
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" required></textarea><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required><br>
+
+                <button type="submit" >Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Link to your JavaScript file -->
+    <script src="cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakfast Menu</title>
+    <link rel="stylesheet" href="sytless.css">
+    <script src="cart.js"></script>
+</head>
+<body>
+    <div class="menu-container">
+        <marquee direction="right">
+            <h1><b>SAT FOODS</b></h1>
+        </marquee>
+        <hr>
+        <h1>LUNCH MENU &#127828;</h1>
+        <h1><a style="color: antiquewhite;" href="cart.html">CART &#128722;</a></h1>
+        <hr>
+        <form action="cart.html" method="post">
+            <div class="menu-items">
+                <div class="menu-item">
+                    <img src="image - Copy (3)/butter naan.jpeg" alt="Butter Naan">
+                    <h3>Butter Naan</h3>
+                    <p>maida, fresh salted butter</p>
+                    <span>Rs.50</span>
+                    <button class="order-btn" onclick="addToCart('Butter Naan', 50)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/chettinad gravy.jpeg" alt="Chettinad Gravy">
+                    <h3>Chettinad Gravy</h3>
+                    <p>Home made masalas, fresh chicken pieces, refined oil</p>
+                    <span>Rs.80</span>
+                    <button class="order-btn" onclick="addToCart('Chettinad Gravy', 80)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/chicken briyani.jpeg" alt="Briyani">
+                    <h3>Briyani</h3>
+                    <p>Fresh chicken pieces, home made masalas, flavorful</p>
+                    <span>Rs.100</span>
+                    <button class="order-btn" onclick="addToCart('Briyani', 100)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/chicken lolipop.jpeg" alt="Chicken Lolipop">
+                    <h3>Chicken Lolipop</h3>
+                    <p>Fresh chicken, refined oil, no color preservatives added</p>
+                    <span>Rs.100</span>
+                    <button class="order-btn" onclick="addToCart('Chicken Lolipop', 100)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/curd rice.jpeg" alt="Curd Rice">
+                    <h3>Curd Rice</h3>
+                    <p>Pure milk, fresh home made curd, fresh fruits, well cooked rice</p>
+                    <span>Rs.30</span>
+                    <button class="order-btn" onclick="addToCart('Curd Rice', 30)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/fish fry.jpeg" alt="Fish Fry">
+                    <h3>Fish Fry</h3>
+                    <p>Fresh fish, refined oil, home made masalas</p>
+                    <span>Rs.100</span>
+                    <button class="order-btn" onclick="addToCart('Fish Fry', 100)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/fried rice.jpeg" alt="Fried Rice">
+                    <h3>Fried Rice</h3>
+                    <p>Basmati rice, refined oil, fresh vegetables, fresh chicken pieces</p>
+                    <span>Rs.80</span>
+                    <button class="order-btn" onclick="addToCart('Fried Rice', 80)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/full meals.jpeg" alt="Full Meals">
+                    <h3>Full Meals</h3>
+                    <p>Unlimited basmati rice with vegetables, rasam, curd, payasam, vadai, sweet</p>
+                    <span>Rs.100</span>
+                    <button class="order-btn" onclick="addToCart('Full Meals', 100)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/kokura rice.jpeg" alt="Kokura Rice">
+                    <h3>Kokura Rice</h3>
+                    <p>Fresh kokura leaves, basmati rice, home made masalas</p>
+                    <span>Rs.50</span>
+                    <button class="order-btn" onclick="addToCart('Kokura Rice', 50)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/veg naan roll.jpeg" alt="Veg Naan Roll">
+                    <h3>Veg Naan Roll</h3>
+                    <p>Fresh vegetables, home made masalas, butter naan</p>
+                    <span>Rs.50</span>
+                    <button class="order-btn" onclick="addToCart('Veg Naan Roll', 50)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/veg noodles.jpeg" alt="Veg Noodles">
+                    <h3>Veg Noodles</h3>
+                    <p>Fresh vegetables, refined oil, noodles</p>
+                    <span>Rs.80</span>
+                    <button class="order-btn" onclick="addToCart('Veg Noodles', 80)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/lemon rice.jpeg" alt="Lemon Rice">
+                    <h3>Lemon Rice</h3>
+                    <p>Lemon, basmati, fried nuts</p>
+                    <span>Rs.30</span>
+                    <button class="order-btn" onclick="addToCart('Lemon Rice', 30)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/sambar rice.jpeg" alt="Sambar Rice">
+                    <h3>Sambar Rice</h3>
+                    <p>Fresh vegetables, ghee, basmati rice</p>
+                    <span>Rs.30</span>
+                    <button class="order-btn" onclick="addToCart('Sambar Rice', 30)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/tamarind rice.jpeg" alt="Tamarind Rice">
+                    <h3>Tamarind Rice</h3>
+                    <p>Home made paste, basmati rice</p>
+                    <span>Rs.30</span>
+                    <button class="order-btn" onclick="addToCart('Tamarind Rice', 30)">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="image - Copy (3)/WhatsApp Image 2024-10-11 at 12.30.25 PM.jpeg" alt="Veg Salad">
+                    <h3>Veg Salad</h3>
+                    <p>Fresh vegetables, fruits, nuts</p>
+                    <span>Rs.30</span>
+                    <button class="order-btn" onclick="addToCart('Veg Salad', 30)">Order Now</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

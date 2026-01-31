@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rich Cuisine</title>
+    <link rel="stylesheet" href="menu.css">
+    
+</head>
+<body>
+    
+    <p style="color: green;">
+        <?php
+        if (isset($_GET['message'])) {
+        echo htmlspecialchars($_GET['message']);
+        }
+        ?>
+    </p>
+
+    <!-- Add the content for the menu page -->
+   
+    <hr>
+    <center><h1>OUR MENU </h1></center>
+    <hr>
+    <div class="wrapper">
+        
+        <div class="image"> 
+            <img src="image - Copy (3)/curd rice.jpeg" height="300px" width="300px">
+
+            <div class="content">
+                <h2>BREAKFAST MENU</h2>
+                <p>Press the click me to place order</p>
+                <button class="order-btn"><a href="idel.html">Order Now</a></button>
+
+            </div>
+
+
+        </div>
+        <div class="wrapper">
+            <div class="image">
+                <img src="image - Copy (3)/full meals.jpeg" height="300px" width="300px">
+
+                <div class="content">
+                    <h2>LUNCH MENU</h2>
+                    <p>Press the click me to place order</p>
+                    <button class="order-btn"><a href="idel.html">Order now</a> </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
